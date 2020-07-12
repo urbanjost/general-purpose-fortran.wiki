@@ -27,16 +27,17 @@ well:
 It makes it a lot easier to test a package manager if you know where a few packages are!
 ## DESCRIPTIONS
 
-  + [*M_time(1)*](https://github.com/urbanjs/M_time)    - Fortran module for manipulating and presenting time and date values
-  + [*M_strings(1)*](https://github.com/urbanjs/M_time) - Fortran string module
-  + [*M_process(1)*](https://github.com/urbanjs/M_time) - Fortran Module for calling process-related C functions from Fortran
-  + [*M_CLI(1)*](https://github.com/urbanjs/M_time)     - command line argument parsing using a prototype command
+  + [*M_time(1)*](https://github.com/urbanjost/M_time)    - Fortran module for manipulating and presenting time and date values
+  + [*M_strings(1)*](https://github.com/urbanjost/M_time) - Fortran string module
+  + [*M_process(1)*](https://github.com/urbanjost/M_time) - Fortran Module for calling process-related C functions from Fortran
+  + [*M_CLI(1)*](https://github.com/urbanjost/M_time)     - command line argument parsing using a prototype command
 
-  + [*M_color*](https://github.com/urbanjs/M_time)      - a Fortran module that lets you convert between common color models
-  + [*M_history(1)*](https://github.com/urbanjs/M_time) - Fortran-based Input History Editor
-  + [*M_calculator*](https://github.com/urbanjs/M_time) - module of routines for parsing expressions and returning values
-  + [*M_msg*](https://github.com/urbanjs/M_time)        - converts any standard scalar type to a string
-  + [*M_io(1)*](https://github.com/urbanjs/M_time)      - basic file operations
+  + [*M_color*](https://github.com/urbanjost/M_time)      - a Fortran module that lets you convert between common color models
+  + [*M_history(1)*](https://github.com/urbanjost/M_time) - Fortran-based Input History Editor
+  + [*M_calculator*](https://github.com/urbanjost/M_time) - module of routines for parsing expressions and returning values
+  + [*M_msg*](https://github.com/urbanjost/M_time)        - converts any standard scalar type to a string
+  + [*M_io(1)*](https://github.com/urbanjost/M_time)      - basic file operations
+  
 
  (1) -  A fortran-lang.org [package](https://fortran-lang.org/packages/)
 
